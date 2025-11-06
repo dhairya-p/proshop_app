@@ -40,3 +40,11 @@
 .read-the-docs {
   color: #888;
 }
+
+.product-title {
+  text-align: center;
+  height: 2.5em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
